@@ -9,6 +9,7 @@
       --fondo: #eef1f6;
       --tinta: #14213d;
       --suave: #4a5775;
+      --cuadro: #ffffff;
       --borde: #c9d2e3;
       --acento: #2f5bff;
     }
@@ -35,7 +36,7 @@
     .volver:hover { text-decoration: underline; }
 
     header {
-      max-width: 1000px;
+      max-width: 800px;
       margin: 0 auto;
       padding: 32px 24px 40px;
       text-align: center;
@@ -50,21 +51,28 @@
     }
 
     main {
-      max-width: 1000px;
+      max-width: 800px;
       margin: 0 auto;
       padding: 0 24px 80px;
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 40px;
-      align-items: start;
+      display: flex;
+      flex-direction: column;
+      gap: 32px;
+    }
+
+    .texto {
+      background: var(--cuadro);
+      border: 1px solid var(--borde);
+      border-radius: 6px;
+      padding: 28px 24px;
     }
 
     .texto p {
       margin: 0 0 1em;
       color: var(--suave);
       font-size: 1.1rem;
-      max-width: 60ch;
     }
+
+    .texto p:last-child { margin-bottom: 0; }
 
     img {
       display: block;
@@ -72,10 +80,6 @@
       height: auto;
       border: 1px solid var(--borde);
       border-radius: 6px;
-    }
-
-    @media (max-width: 760px) {
-      main { grid-template-columns: 1fr; gap: 28px; }
     }
   </style>
 </head>
